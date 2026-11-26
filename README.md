@@ -61,7 +61,7 @@ A curated collection of **Digital Forensics, Cyber Forensics, and Incident Respo
 
 | Forensic Tool | Type | Description |
 |---|---|---|
-| [FTK Imager](https://www.exterro.com/ftk-product-downloads/ftk-imager-version-4-7-1) | Free | `Tool`: Imaging(Volatile & Non-Volatile), Carving, Mounting; `Uses`: file, disk & registry analysis |
+| [FTK Imager](https://www.exterro.com/digital-forensics-software/ftk-imager) | Free | `Tool`: Imaging(Volatile & Non-Volatile), Carving, Mounting; `Uses`: file, disk & registry analysis |
 | [Encase](https://www.opentext.com/products/forensic) | Paid | `Tool`: Imaging, Carving; `Uses`: gathering & analysing digital evidence across computers, mobile devices & networks |
 | [ProDiscover Forensics](https://prodiscover.com/) | Paid | `Tool`: forensic software suite; `Uses`: capture & analyze disk images, recover deleted files & investigate data for evidence|
 | [dd/dc3dd](https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html) | Free | Standard Unix utility used for bit-by-bit copying and creating raw disk images. |
